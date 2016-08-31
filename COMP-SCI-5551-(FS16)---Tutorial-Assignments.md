@@ -6,5 +6,4 @@
 
 Tutorial 1 - Assignments (Due Aug 31st, 2016 by 11:59 pm)
 
-Click here
-
+[Click here](about:blank)
