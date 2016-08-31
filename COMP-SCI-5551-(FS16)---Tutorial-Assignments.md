@@ -6,5 +6,5 @@
 
 Tutorial 1 - Assignments (Due Aug 31st, 2016 by 11:59 pm)
 
-[Click here](http://about:blank)
+[Click here](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/Tutorial_1_Assignments/COMP-SCI_5551_(FS16)_-_Tutorial_1_-_Assignment_-_Dayu_Wang_-_PDF.pdf)
 
