@@ -25,3 +25,10 @@ To the grader:
 1. Please use localhost:3040 to run the HTML file.
 
 2. The Alchemy (Bluemix) API Key will expire in 30 days (today is Sep 14th, 2016).
+
+Tutorial 4 - Assignment (Due Sep 21st, 2016 by 11:59 pm)
+
+[Documentation (with Screenshots)](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_(Documentation)_-_Dayu_Wang_(59)_-_PDF.pdf)
+
+[Source Code](https://github.com/dwk894/CS5551_FS16_Tutorial/tree/master/Source/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_-_Dayu_Wang_(59))
+
