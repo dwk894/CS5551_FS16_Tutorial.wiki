@@ -4,13 +4,13 @@
 
 ### Dayu Wang (59)
 
-Tutorial 1 - Assignment (Due Aug 31st, 2016 by 11:59 pm)
+### Tutorial 1 - Assignment (Due Aug 31st, 2016 by 11:59 pm)
 
 [Click here](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_1_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_1_-_Assignment_-_Dayu_Wang_-_PDF.pdf)
 
 
 
-Tutorial 2 - Assignment (Due Sep 7th, 2016 by 11:59 pm)
+### Tutorial 2 - Assignment (Due Sep 7th, 2016 by 11:59 pm)
 
 ScreenShots:
 
@@ -18,7 +18,7 @@ ScreenShots:
 
 
 
-Tutorial 3 - Assignment (Due Sep 14th, 2016 by 11:59 pm)
+### Tutorial 3 - Assignment (Due Sep 14th, 2016 by 11:59 pm)
 
 [Documentation (with Screenshots)](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_3_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_3_-_Assignment_(Documentation)_-_Dayu_Wang_(59)_-_PDF.pdf)
 
@@ -32,7 +32,7 @@ To the grader:
 
 
 
-Tutorial 4 - Assignment (Due Sep 21st, 2016 by 11:59 pm)
+### Tutorial 4 - Assignment (Due Sep 21st, 2016 by 11:59 pm)
 
 [Documentation (with Screenshots)](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_(Documentation)_-_Dayu_Wang_(59)_-_PDF.pdf)
 
