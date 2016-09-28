@@ -38,3 +38,9 @@ To the grader:
 
 [Source Code](https://github.com/dwk894/CS5551_FS16_Tutorial/tree/master/Source/COMP-SCI_5551_(FS16)_-_Tutorial_4_-_Assignment_-_Dayu_Wang_(59))
 
+### Tutorial 5 - Assignment (Due Sep 28st, 2016 by 11:59 pm)
+
+[Documentation (with Screenshots)](https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_5_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_5_-_Assignment_-_Dayu_Wang_(59)_-_PDF.pdf)
+
+[Source Code (with Test Cases)](https://github.com/dwk894/CS5551_FS16_Tutorial/tree/master/Source/COMP-SCI_5551_(FS16)_-_Tutorial_5_-_Assignment_-_Dayu_Wang_(59)
+
