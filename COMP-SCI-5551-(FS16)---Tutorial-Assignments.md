@@ -50,3 +50,9 @@ To the grader:
 
 [Source Code] (https://github.com/dwk894/CS5551_FS16_Tutorial/tree/master/Source/COMP-SCI_5551_(FS16)_-_Tutorial_6_-_Assignment_-_Dayu_Wang_(59)/PhotoandMap)
 
+### Tutorial 7 - Assignment (Due Oct 12th, 2016 by 11:59 pm)
+
+[Documentation (Screenshots)] (https://github.com/dwk894/CS5551_FS16_Tutorial/blob/master/Documentation/COMP-SCI_5551_(FS16)_-_Tutorial_7_-_Assignment_-_Dayu_Wang_(59)/COMP-SCI_5551_(FS16)_-_Tutorial_7_-_Documentation_-_Dayu_Wang_(59)_-_PDF.pdf)
+
+[Source Code] (https://github.com/dwk894/CS5551_FS16_Tutorial/tree/master/Source/Lab_7)
+
